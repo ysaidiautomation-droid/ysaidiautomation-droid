@@ -20,6 +20,13 @@ I learn by building. I use AI to design, write, edit and make small tools, then 
 <a href="https://www.instagram.com/youssefsaidi.claude/"><img src="./assets/btn-instagram.svg" height="36" alt="Follow @youssefsaidi.claude on Instagram"></a>
 <a href="#four-prompts-to-copy"><img src="./assets/btn-prompts.svg" height="36" alt="Copy my prompts"></a>
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/wave-phone.svg">
+    <img src="./assets/wave.svg" width="100%" alt="Moving line of blue dots">
+  </picture>
+</p>
+
 ## What I've built with AI
 
 <p align="center">
@@ -41,6 +48,13 @@ I learn by building. I use AI to design, write, edit and make small tools, then 
 **Instagram tracker** records how my posts do and turns the numbers into rules for my next video. Made with JavaScript.
 
 I use both for my own content. The code isn't public yet.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/wave-phone.svg">
+    <img src="./assets/wave.svg" width="100%" alt="Moving line of blue dots">
+  </picture>
+</p>
 
 ## Four prompts to copy
 
