@@ -1,18 +1,45 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/hero-mobile.svg">
-    <img src="./assets/readme/hero.svg" width="100%" alt="Youssef Saidi, AI builder from Tunisia. I help you finish one useful thing with Claude, in simple English.">
+    <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
+    <img src="./assets/hero.svg" width="100%" alt="Youssef Saidi, AI builder from Tunisia, smiling in glasses and a black polo. I help you finish one useful thing with Claude, in simple English.">
   </picture>
 </p>
 
-**Hi, I'm Youssef.** I learn by building. I use AI to design, write, edit and make small tools, then I explain it in simple English so students and young builders can use it too.
+# One useful thing, finished.
 
-## Start here: four prompts to copy
+I learn by building. I use AI to design, write, edit and make small tools, then I explain it in simple English so students and young builders can use it too.
+
+<a href="https://www.instagram.com/youssefsaidi.claude/"><img src="./assets/btn-instagram.svg" height="36" alt="Follow @youssefsaidi.claude on Instagram"></a>
+<a href="#four-prompts-to-copy"><img src="./assets/btn-prompts.svg" height="36" alt="Copy my prompts"></a>
+
+## What I've built with AI
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/prompts-mobile.svg">
-    <img src="./assets/readme/prompts.svg" width="100%" alt="Four Claude prompts: check your work, attack your plan, turn a job into a skill, leave a long chat.">
+    <source media="(max-width: 600px)" srcset="./assets/carousel-phone.svg">
+    <img src="./assets/carousel.svg" width="100%" alt="Carousel maker: a short plan goes in, finished slides come out. Shown with four real slides about using Claude.">
+  </picture>
+</p>
+
+**Carousel maker** turns a short written plan into finished Instagram slides, as photos or moving slides. The slides above are real ones I made with it. Made with Python and HTML.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/tracker-phone.svg">
+    <img src="./assets/tracker.svg" width="100%" alt="Instagram tracker: every post teaches the next one. Dotted columns with the tallest in blue.">
+  </picture>
+</p>
+
+**Instagram tracker** records how my posts do and turns the numbers into rules for my next video. Made with JavaScript.
+
+I use both for my own content. The code isn't public yet.
+
+## Four prompts to copy
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/prompts-mobile.svg">
+    <img src="./assets/prompts.svg" width="100%" alt="Four Claude prompts: check your work, attack your plan, turn a job into a skill, leave a long chat.">
   </picture>
 </p>
 
@@ -77,20 +104,9 @@ Leave out anything the new chat does not need.
 
 Remove names, phone numbers and health details before you paste anything. AI can still be wrong, so check the important parts yourself.
 
-## Tools I've built with AI
-
-- **Carousel maker.** Turns a short written plan into finished Instagram slides, as photos or moving slides. Made with Python and HTML.
-- **Instagram tracker.** Records how my posts do and turns the numbers into rules for my next video. Made with JavaScript.
-
-I use both for my own content. The code isn't public yet.
-
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/rule-mobile.svg">
-    <img src="./assets/readme/rule.svg" width="100%" alt="My rule: do a job by hand 10 times before you give it to AI.">
+    <source media="(max-width: 600px)" srcset="./assets/rule-mobile.svg">
+    <img src="./assets/rule.svg" width="100%" alt="My rule: do a job by hand 10 times before you give it to AI.">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.instagram.com/youssefsaidi.claude/"><img src="./assets/readme/instagram.svg" width="320" alt="Follow @youssefsaidi.claude on Instagram"></a>
 </p>
