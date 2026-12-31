@@ -1,11 +1,19 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/name-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/name-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+    <img src="./assets/name-light.svg" width="100%" alt="Youssef Saidi">
+  </picture>
+</p>
+<p align="center">
+  <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
-    <img src="./assets/hero.svg" width="100%" alt="Youssef Saidi, AI builder from Tunisia, smiling in glasses and a black polo. I help you finish one useful thing with Claude, in simple English.">
+    <img src="./assets/hero.svg" width="100%" alt="Youssef smiling in glasses and a black polo. Messy requests fly into a chat bubble and become one tick: one useful thing, finished. With Claude, in simple English.">
   </picture>
 </p>
 
-# One useful thing, finished.
+# AI builder, based in Tunisia.
 
 I learn by building. I use AI to design, write, edit and make small tools, then I explain it in simple English so students and young builders can use it too.
 
